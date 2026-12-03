@@ -1,5 +1,5 @@
 {
-  key_type p256
+  key_type p384
   email kevin@vcsjones.com
   default_sni vcsjones.dev
   on_demand_tls {
